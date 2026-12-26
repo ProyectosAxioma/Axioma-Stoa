@@ -6,7 +6,7 @@
 export const SITE_TITLE = 'Axioma Stoa';
 export const SITE_DESCRIPTION = 'Plantilla moderna de blog y sitio web construida con Astro, Tailwind CSS y Keystatic CMS.';
 export const SITE_PROPIETARIO = 'Proyectos Axioma';
-export const GITHUB_REPO = 'Proyectos-axioma/Axioma-Stoa';
+export const GITHUB_REPO = 'ProyectosAxioma/Axioma-Stoa';
 export const SITE_URL = 'https://tusitio.com';
 export const TEMA_CLARO = 'lofi';
 export const TEMA_OSCURO = 'black';

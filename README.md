@@ -2,7 +2,7 @@
 
 **Axioma Stoa** es una plantilla moderna, rápida, segura y accesible con **Blog integrado**, contacto directo vía **WhatsApp** y administración completa de contenido mediante **Keystatic CMS (MDX)**, construida con **Astro**, **Tailwind CSS v4** y **DaisyUI v5**.
 
-Desarrollada por **[Proyectos Axioma](https://github.com/Proyectos-axioma/Axioma-Stoa)** bajo licencia **MIT**.
+Desarrollada por **[Proyectos Axioma](https://github.com/ProyectosAxioma/Axioma-Stoa)** bajo licencia **MIT**.
 
 ---
 
@@ -42,7 +42,7 @@ Edita el archivo [`src/consts.ts`](./src/consts.ts) para definir la identidad t�
 export const SITE_TITLE = 'Axioma Stoa';
 export const SITE_DESCRIPTION = 'Descripción de tu sitio web para buscadores (SEO)';
 export const SITE_PROPIETARIO = 'Proyectos Axioma'; // Autor por defecto y publisher JSON-LD
-export const GITHUB_REPO = 'Proyectos-axioma/Axioma-Stoa'; // usuario/repositorio para Keystatic
+export const GITHUB_REPO = 'ProyectosAxioma/Axioma-Stoa'; // usuario/repositorio para Keystatic
 export const SITE_URL = 'https://tusitio.com'; // Dominio final de producción
 export const TEMA_CLARO = 'lofi';
 export const TEMA_OSCURO = 'black';
@@ -110,7 +110,7 @@ El enlace de GitHub en el pie de página ahora se administra directamente desde 
 
 ## 🙌 Créditos, Transparencia y Agradecimientos
 
-- Creado y mantenido por **[Proyectos Axioma](https://github.com/Proyectos-axioma/Axioma-Stoa)**.
+- Creado y mantenido por **[Proyectos Axioma](https://github.com/ProyectosAxioma/Axioma-Stoa)**.
 - Construido inicialmente a partir de la plantilla oficial **[Astro Starter Kit: Blog](https://github.com/withastro/astro/tree/main/examples/blog)** (bajo licencia MIT) y mejorado con integración de WhatsApp, Keystatic CMS (MDX), Tailwind CSS v4, DaisyUI v5 y prácticas de seguridad y accesibilidad.
 - El diseño original de la plantilla base de Astro estuvo inspirado en **[Bear Blog](https://github.com/HermanMartinus/bearblog/)** de [Herman Martinus](https://herman.bearblog.dev).
 - Se usaron herramientas de IA para el desarrollo (Gemini 3.1 Pro, Gemini 4 Argon y Gemini 4 Neon).
